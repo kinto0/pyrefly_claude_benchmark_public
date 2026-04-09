@@ -13,7 +13,7 @@ A mock Python project with 22 files. The `get_user()` function changes its retur
 def get_user(user_id: int) -> User:
 
 # AFTER
-def get_user(user_id: int, include_deleted: bool = False) -> User | None:
+def get_user(user_id: int) -> User | None:
 ```
 
 14 consumer files break with 64 total type errors. The agent must find and fix all of them.
